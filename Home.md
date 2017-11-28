@@ -10,30 +10,30 @@ The moveIt! dual arm planning code is a framework composed by several ROS module
 This wiki contains a user manual for each component and a brief description.
 
 ### Installation
-[Installation](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/Installation) 
+[Installation](https://github.com/laas/moveit_dual_arm_planning/wiki/Installation) 
 
 ### Local documentation
 After the installation step, you can generate the documentation on your computer if you need to have an offline access to it.
-[Local documentation](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/LocalDoc) 
+[Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/LocalDoc) 
 
 ### Tests 
-[scripts for testing](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/tools)
+[scripts for testing](https://github.com/laas/moveit_dual_arm_planning/wiki/tools)
 
 ### Modules descriptions:
-[move_groupx](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/move_groupx)  
-[dual_arm_manipulation](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/dual_arm_manipulation)  
-[dual_arm_msgs](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/dual_arm_msgs)  
-[dual_arm_constraint_sampler](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/dual_arm_constraint_sampler)  
-[dual_arm_planning_tutorials](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/moveit_dual_arm_planning_tutorials)  
-[moveit_ompl_dual_arm_planning_context](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/moveit_ompl_dual_arm_planning_context)  
+[move_groupx](https://github.com/laas/moveit_dual_arm_planning/wiki/move_groupx)  
+[dual_arm_manipulation](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_manipulation)  
+[dual_arm_msgs](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_msgs)  
+[dual_arm_constraint_sampler](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_constraint_sampler)  
+[dual_arm_planning_tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_dual_arm_planning_tutorials)  
+[moveit_ompl_dual_arm_planning_context](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_ompl_dual_arm_planning_context)  
 
 ### Other
-[FAQ](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/FAQ)
+[FAQ](https://github.com/laas/moveit_dual_arm_planning/wiki/FAQ)
 
 
 
 
-If you can't find an answer in this wiki, you can open a new issue [here](https://github.com/yoann-solana/moveit_dual_arm_planning/issues)
+If you can't find an answer in this wiki, you can open a new issue [here](https://github.com/laas/moveit_dual_arm_planning/issues)
 
 
 
@@ -46,7 +46,7 @@ You may need first to get catkin [cmake_module](http://wiki.ros.org/cmake_module
 
 ```shell
 > cd ${CATKIN_PATH}/src
-> git clone https://github.com/yoann-solana/moveit_dual_arm_planning.git
+> git clone https://github.com/laas/moveit_dual_arm_planning.git
 > cd ..
 > catkin_make
 ```
