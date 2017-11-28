@@ -21,6 +21,7 @@ This wiki contains:
 [dual_arm_constraint_sampler](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_constraint_sampler)  
 [dual_arm_planning_tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_dual_arm_planning_tutorials)  
 [moveit_ompl_dual_arm_planning_context](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_ompl_dual_arm_planning_context)
+
 [moveit_planner_visual_tools](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_planner_visual_tools)  
 
 ### Installation
