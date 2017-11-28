@@ -5,7 +5,7 @@ If you need to have an off-line access to the documentation on your computer the
 
 Pre-requisites
 --------------
-* The code for MoveIt! dual arm planning must be on your computer. If not do the [installation](https://github.com/yoann-solana/moveit_dual_arm_planning/wiki/Installation).  
+* The code for MoveIt! dual arm planning must be on your computer. If not do the [installation](https://github.com/laas/moveit_dual_arm_planning/wiki/Installation).  
 
 Generating the documentation
 ----------------------------
