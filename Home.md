@@ -14,7 +14,7 @@ This wiki contains a user manual for each component and a brief description.
 
 ### Local documentation
 After the installation step, you can generate the documentation on your computer if you need to have an offline access to it.
-[Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/LocalDoc) 
+[Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/Local Documentation) 
 
 ### Tests 
 [scripts for testing](https://github.com/laas/moveit_dual_arm_planning/wiki/tools)
