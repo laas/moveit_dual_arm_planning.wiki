@@ -34,19 +34,3 @@ After the installation step, you can generate the documentation on your computer
 
 
 If you can't find an answer in this wiki, you can open a new issue [here](https://github.com/laas/moveit_dual_arm_planning/issues)
-
-
-
-## How to install moveit_dual_arm_planning?
-
-**Install moveit_dual_arm_planning**
-
-To do so, go to your [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace).
-You may need first to get catkin [cmake_module](http://wiki.ros.org/cmake_modules). Then use the following commands :
-
-```shell
-> cd ${CATKIN_PATH}/src
-> git clone https://github.com/laas/moveit_dual_arm_planning.git
-> cd ..
-> catkin_make
-```
