@@ -8,11 +8,11 @@ The moveIt! dual arm planning code is a framework composed by several ROS module
 
 ## What will I find in this wiki?
 This wiki contains:
-* Description of the modules
+* Descriptions of the modules
 * Instructions to install the code
 * Instructions to generate documentation on your computer
-* Some tutorials describing describing and showing the dual arm capability (c++ and python)
-* an user manual for each component and a brief description.
+* Some tutorials describing and showing the dual arm capability (c++ and python)
+* An user manual for each component and a brief description.
 
 ### Modules descriptions:
 [move_groupx](https://github.com/laas/moveit_dual_arm_planning/wiki/move_groupx)  
