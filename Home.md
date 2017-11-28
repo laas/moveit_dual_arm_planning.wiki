@@ -30,7 +30,7 @@ After the installation step, you can generate the documentation on your computer
 [Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/Local_documentation) 
 
 ### Tutorials 
-[tuto1](https://github.com/laas/moveit_dual_arm_planning/wiki/tuto1)
+[Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)
 
 ### Other
 [FAQ](https://github.com/laas/moveit_dual_arm_planning/wiki/FAQ)
