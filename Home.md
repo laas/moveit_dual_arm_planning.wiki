@@ -13,7 +13,6 @@ This wiki contains:
 * Instructions to install the code
 * Instructions to generate documentation on your computer
 * Some tutorials describing and showing the dual arm capability (c++ and python)
-* An user manual for each component and a brief description.
 * Some results about the dual arm planning
 
 ### Concept description:
@@ -37,6 +36,9 @@ After the installation step, you can generate the documentation on your computer
 
 ### Tutorials 
 [Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)
+
+### Results about the dual arm planning
+TODO
 
 ### Other
 [FAQ](https://github.com/laas/moveit_dual_arm_planning/wiki/FAQ)
