@@ -7,7 +7,20 @@ This code was developed in order to add the dual arm capability to the moveIt! R
 The moveIt! dual arm planning code is a framework composed by several ROS modules.
 
 ## What will I find in this wiki?
-This wiki contains a user manual for each component and a brief description.
+This wiki contains:
+* Description of the modules
+* Instructions to install the code
+* Instructions to generate documentation on your computer
+* Some tutorials describing describing and showing the dual arm capability (c++ and python)
+* an user manual for each component and a brief description.
+
+### Modules descriptions:
+[move_groupx](https://github.com/laas/moveit_dual_arm_planning/wiki/move_groupx)  
+[dual_arm_manipulation](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_manipulation)  
+[dual_arm_msgs](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_msgs)  
+[dual_arm_constraint_sampler](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_constraint_sampler)  
+[dual_arm_planning_tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_dual_arm_planning_tutorials)  
+[moveit_ompl_dual_arm_planning_context](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_ompl_dual_arm_planning_context)  
 
 ### Installation
 [Installation](https://github.com/laas/moveit_dual_arm_planning/wiki/Installation) 
@@ -18,14 +31,6 @@ After the installation step, you can generate the documentation on your computer
 
 ### Tutorials 
 [tuto1](https://github.com/laas/moveit_dual_arm_planning/wiki/tuto1)
-
-### Modules descriptions:
-[move_groupx](https://github.com/laas/moveit_dual_arm_planning/wiki/move_groupx)  
-[dual_arm_manipulation](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_manipulation)  
-[dual_arm_msgs](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_msgs)  
-[dual_arm_constraint_sampler](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_arm_constraint_sampler)  
-[dual_arm_planning_tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_dual_arm_planning_tutorials)  
-[moveit_ompl_dual_arm_planning_context](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_ompl_dual_arm_planning_context)  
 
 ### Other
 [FAQ](https://github.com/laas/moveit_dual_arm_planning/wiki/FAQ)
