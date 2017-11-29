@@ -13,4 +13,10 @@ TODO: add picture representing the four stages.
 ### Remark about dual arm pick
 The dual arm pick is not a real function which plan a motion for both arms to pick an object. However, it is a feature that could be implemented. 
 
-For now, the dual arm pick must be used to attach an object (already attached to another arm) to a second arm. It means it should be used on a second arm after a call to pick with a first arm. In short, this function allows to pick an object without create a conflict about the object already attach to an arm. An input parameter allows to switch the attach (end effector link) from the first arm to the second arm (end effector link) if specified by the user.    
+For now, the dual arm pick must be used to attach an object (already attached to another arm) to a second arm. It means it should be used on a second arm after a call to pick with a first arm. In short, this function allows to pick an object without create a conflict about the object already attach to an arm. An input parameter allows to switch the attach (end effector link) from the first arm to the second arm (end effector link) if specified by the user.  
+
+### Dual arm pick action
+TODO
+
+### Dual arm place action
+TODO  
