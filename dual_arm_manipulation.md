@@ -1,5 +1,5 @@
 ### Description of the capability
-This package, inspired from the moveit_ros_manipulation package, defines the dual arm manipulation capability as two ROS action servers for dual arm pick/place. This is the highest layer of the dual arm capability. 
+This package, inspired from the moveit_ros_manipulation package, defines the dual arm manipulation capability as two ROS action servers for dual arm pick/place. This is the second highest layer of the dual arm capability. 
 
 ## Description of an action
 Each action has four stages which are a specific part of a motion.
