@@ -28,11 +28,11 @@ TODO
 [moveit_planner_visual_tools](https://github.com/laas/moveit_dual_arm_planning/wiki/moveit_planner_visual_tools)   
 
 ### Installation
-[Installation](https://github.com/laas/moveit_dual_arm_planning/wiki/Installation) 
+[Installation](https://github.com/laas/moveit_dual_arm_planning/wiki/installation) 
 
 ### Local documentation
 After the installation step, you can generate the documentation on your computer if you need to have an offline access to it.
-[Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/Local_documentation) 
+[Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/local_documentation) 
 
 ### Tutorials 
 [Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)
