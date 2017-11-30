@@ -1,4 +1,4 @@
-### Description of the capability
+# Description of the capability
 This package, inspired from the moveit_ros_manipulation package, defines the dual arm manipulation capability as two ROS action servers for dual arm pick/place. This is the second highest layer of the dual arm capability. 
 
 ## Description of an action
@@ -15,8 +15,20 @@ The dual arm pick is not a real function which plan a motion for both arms to pi
 
 For now, the dual arm pick must be used to attach an object (already attached to another arm) to a second arm. It means it should be used on a second arm after a call to pick with a first arm. In short, this function allows to pick an object without create a conflict about the object already attach to an arm. An input parameter allows to switch the attach (end effector link) from the first arm to the second arm (end effector link) if specified by the user.  
 
-### Dual arm pick action
+# Dual arm actions common mechanism
+An overview of the internal mechanism to process a dual arm request is given in this section.
+When a dual arm request is received the first steps for dual arm pick/place are similar
+* Check if the group used by the user is the one declared for the manipulation in the dual_arm_manipulation.yaml config file.
+* Check if the object is attached to one end effector link (dual_arm_pick case) or one end effector link among the both arms (dual_arm_palce case).
+* Update the Allowed Collision Matrix (ACM) to enable the collision between:
+  * the object and all the links of both end effectors (if they exist)
+  * the object and the touch links defined in the object
+  * if the support_surface is specified by the user
+    * the object and the support_surface
+    * the support_surface and all the links of the grippers if allow_grippers_collision_support is defined by the user
+
+## Dual arm pick action
 TODO
 
-### Dual arm place action
+## Dual arm place action
 TODO  
