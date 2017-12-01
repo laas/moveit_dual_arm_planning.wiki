@@ -19,5 +19,5 @@ In the dual arm planning this sampler process this constraints during the random
 # How this constraint sampler works?
 This dual arm constraint sampler follows the shape imposed by the parent class ConstraintSampler to generate a state following a given constraint:
 * Use the allocator class to check if the sampler can process the constraint (three case above)
-* If yes, configure the sampler. Internally variables will be set to process the case which was identified. This allow to speed the next step
-* Then sample the state following the case configured 
+* If yes, configures the sampler. Internally variables will be set to process the case which was identified. This allows to speed the next step
+* Then samples the state following the case configured 
