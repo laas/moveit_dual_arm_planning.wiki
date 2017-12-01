@@ -7,8 +7,8 @@ This code was developed in order to add the dual arm capability to the moveIt! R
 The moveIt! dual arm planning code is a framework composed by several ROS modules.
 
 ## Note 
-* The code was tested with the PR2 robot and the NextageOpen robot under ROS Indigo and Ubuntu 14.04. In the next weeks, the development will move to ROS Kinetic and Ubuntu 16.04. 
-*The code is still in development and new features are coming (capability map, experience based planner).
+* The code was tested with the PR2 robot and the NextageOpen robot under ROS Indigo and Ubuntu 14.04. In the next weeks, the development will move to ROS Kinetic and Ubuntu 16.04.  
+* The code is still in development and new features are coming (capability map, experience based planner).
 
 ## What will I find in this wiki?
 This wiki contains:
