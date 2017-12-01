@@ -20,3 +20,6 @@ This tools provide publish markers of visualization_msgs::Marker type which repr
 * NearestState_mk represents an orange sphere. It is used to display the state which is the closed to the sampled state.
 * State_mk represent a coloured sphere. It is used by the functions below. A user can use it for any state with any color.
 * Path_mk represent a sequence of spheres and lines between them. Is is used to display a path.
+
+# Tutorials
+A tutorial to modify an existing planner to display it state is available [here](https://github.com/laas/moveit_dual_arm_planning/wiki/customize_planner).
