@@ -56,3 +56,9 @@ The configuration of this case is done in several steps. It uses the kinematic s
 * As in the previous case configure the tree allowed collision matrices.
 
 ### Sample
+The sample is done in several steps. If one step failed the sampler will abort and try a new iteration is the maximum number of attempts is not reached.
+* Sample the torso by using the torso sampler.
+* Sample randomly the state of the left arm.
+* Compute the goal pose of the right end effector link by using the relative transform between the end effector links.
+* Call the right arm IK solver to generate the state of the right arm reaching the goal pose.
+* Call the validity checker functions to check if the state are valid (collision free, joints in their physical bounds)
