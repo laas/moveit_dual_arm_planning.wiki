@@ -1,5 +1,5 @@
 # Overview
-This package contains a ConstraintSampler plugin used by moveIt! to generate a state following a given constraint. 
+This package contains a ConstraintSampler plugin used by moveIt! to generate a state following a given dual arm constraint. 
 
 # In which case this constraint sampler will be used?
 This constraint sampler will be used by moveIt! only if the group where the constraint is applied is one of the group defined in the dual_arm_manipulation config file (in your robot_moveit_config package) and the given constraints can be processed in one of the next tree cases:
