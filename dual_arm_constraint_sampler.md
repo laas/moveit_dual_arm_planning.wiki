@@ -19,5 +19,30 @@ In the dual arm planning this sampler process this constraints during the random
 # How this constraint sampler works?
 This dual arm constraint sampler follows the shape imposed by the parent class ConstraintSampler to generate a state following a given constraint:
 * Use the allocator class to check if the sampler can process the constraint (three case above)
-* If yes, configures the sampler. Internally variables will be set to process the case which was identified. This allows to speed the next step
+* If yes, configures the sampler. Internally variables will be set to process the case which was identified. This allows to speed the next step.
 * Then samples the state following the case configured 
+
+## Joints constraint case 
+### Configure 
+This step will simply selects and configures the default joint constraint sampler of MoveIt!.
+
+### Sample
+
+## Pose constraint case
+### Configure 
+The configuration of this case is done in several steps. It configures three samplers, one for each arm and one for the torso (if the group where the given constraint is applied has a torso group):
+* Convert the position and orientation constraint of each end effector link in the frame of the torso.
+* Then for the left arm extracts the position and orientation constraints related to this arm to build its own constraint. Then builds and configures an IK constraint sampler.
+* Do the same for the right arm
+* If the torso is used, then a new joints constraint will be built. In order to keep the generality of this dual arm sampler, the constraint applied on each joint of the torso use its full range. The a joint sampler is configured following this constraint.
+* The next state configure the three validity checker functions that will be used by the samplers.
+  * Since the torso state will be sampled first, the allowed collision matrix used by the validity checker function in the torso constraint sampler is configured to not take into account of all the links of both arms.
+  * For the left arm, the allowed collision matrix is configured to not take into account of the links of the right arm.
+  * For the right arm, the allowed collision matrix is configured is to take into account of the links of the left arm.
+
+### Sample
+
+## Closed kinematic chain case
+### Configure 
+
+### Sample
