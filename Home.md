@@ -4,11 +4,11 @@
 ## What is MOVEIT DUAL ARM PLANNING?
 This code was developed in order to add the dual arm capability to the moveIt! ROS package. The dual arm capability manages coordinated dual arm manipulation through two action servers (dual arm pick and dual arm place). This code was developed in the frame of the [ECHORD++: Dual Arm Worker project](http://echord.eu/dualarmworker/).
 
+The moveIt! dual arm planning code is a framework composed by several ROS modules.
+
 ## Note 
 The code was tested with the PR2 robot and the NextageOpen robot under ROS Indigo and Ubuntu 14.04.
 In the next weeks, the development will move to ROS Kinetic and Ubuntu 16.04.
-
-The moveIt! dual arm planning code is a framework composed by several ROS modules.
 
 ## What will I find in this wiki?
 This wiki contains:
