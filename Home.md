@@ -35,8 +35,8 @@ After the installation step, you can generate the documentation on your computer
 [Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/local_documentation) 
 
 ### Tutorials 
-[Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot) 
-[Updating a planner to publish its state: custom planner](https://github.com/laas/moveit_dual_arm_planning/wiki/customize_planner) 
+[Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)  
+[Updating a planner to publish its state: custom planner](https://github.com/laas/moveit_dual_arm_planning/wiki/customize_planner)  
 
 ### Results about the dual arm planning
 TODO
