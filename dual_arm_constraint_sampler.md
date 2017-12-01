@@ -1,14 +1,17 @@
 # Overview
 This package contains a ConstraintSampler plugin used by moveIt! to generate a state following a given constraint. 
 
-# In this case this constraint sampler will be used?
-This constraint sampler will be used by moveIt! only if the group where the constraint is applied is one of the group defined in the dual_arm_manipulation config file (in your robot_moveit_config package) and the given constraints can be processed in one of the next tree case:
+# In which case this constraint sampler will be used?
+This constraint sampler will be used by moveIt! only if the group where the constraint is applied is one of the group defined in the dual_arm_manipulation config file (in your robot_moveit_config package) and the given constraints can be processed in one of the next tree cases:
 
 ## Joints constraint case 
-If the given constraints contains only joint constraints applied on all the links of the group then the sampler will be used to generate the state
+If the given constraints contains only joint constraints applied on all the links of the group then the sampler will be used to generate the state.
+In the dual arm planning this sampler process this constraints during the computation of the goal state.
 
 ## Pose constraint case
 If the given constraint has a position and orientation constraints for each end effector link then the sampler will generate the state. An optional constraint can be defined for the torso.
+In the dual arm planning this sampler process this constraints during the computation of the goal state (second highest layer).
 
 ## Closed kinematic chain case
-TODO
+If the given constraint defined only a relative pose between the end effector then the sampler will generate a state. 
+In the dual arm planning this sampler process this constraints during the random sampling step of the planner.
