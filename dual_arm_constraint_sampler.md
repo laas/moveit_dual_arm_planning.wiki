@@ -44,5 +44,10 @@ The configuration of this case is done in several steps. It configures three sam
 
 ## Closed kinematic chain case
 ### Configure 
+The configuration of this case is done in several steps. It uses the kinematic solver of each arm and a sampler for the torso (if the group where the given constraint is applied has a torso group):
+* Instantiate and configure the kinematic solver for each arm.
+* Extract from the given constraint the transform between the two end effector links.
+* As in the previous case, if the torso is used construct its constraint and configure its sampler.
+* As in the previous case configure the tree allowed collision matrices.
 
 ### Sample
