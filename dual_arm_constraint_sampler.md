@@ -34,7 +34,7 @@ The configuration of this case is done in several steps. It configures three sam
 * Convert the position and orientation constraint of each end effector link in the frame of the torso.
 * Then for the left arm extracts the position and orientation constraints related to this arm to build its own constraint. Then builds and configures an IK constraint sampler.
 * Do the same for the right arm
-* If the torso is used, then a new joints constraint will be built. In order to keep the generality of this dual arm sampler, the constraint applied on each joint of the torso use its full range. The a joint sampler is configured following this constraint.
+* If the torso is used, then a new joints constraint will be built. In order to keep the generality of this dual arm sampler, the constraint applied on each joint of the torso use its full range. The joint sampler is configured following this constraint.
 * The next state configure the three validity checker functions that will be used by the samplers.
   * Since the torso state will be sampled first, the allowed collision matrix used by the validity checker function in the torso constraint sampler is configured to not take into account of all the links of both arms.
   * For the left arm, the allowed collision matrix is configured to not take into account of the links of the right arm.
