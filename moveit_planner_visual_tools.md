@@ -9,7 +9,7 @@ Unfortunately, this feature is invasive for a planner because it required to mod
 
 # How is represented the state of the planner
 Which this tool a state is represented by a sphere and a link between two states is represented by a line.
-This tool required the user to implement and bind the stateToPointFn(ompl::base::State* state) function in order to represent the state as a sphere. This give the liberty to the user to decide what the sphere can represent related to a state (the pose of a link or an object for instance).
+This tool required the user to implement and bind the stateToPointFn(ompl::base::State* state) function in order to represent a state as a sphere. This give the liberty to the user to decide what the sphere can represent related to a state (the pose of a link or an object for instance).
 
 This tools provide publish markers of visualization_msgs::Marker type which represents different entities:
 * StartState_mk represents a green sphere. It is used to display the initial state of the planning problem
