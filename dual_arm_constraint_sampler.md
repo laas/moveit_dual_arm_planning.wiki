@@ -20,13 +20,14 @@ In the dual arm planning this sampler process this constraints during the random
 This dual arm constraint sampler follows the shape imposed by the parent class ConstraintSampler to generate a state following a given constraint:
 * Use the allocator class to check if the sampler can process the given constraint (three cases above)
 * If yes, configures the sampler. Internally variables will be set to process the case which was identified. This allows to speed the next step.
-* Then samples the state following the case configured 
+* If the sampler is configured, samples the state following the case configured. This step will try to sample a state while it is invalid and the maximum number of attempts is not reached.
 
 ## Joints constraint case 
 ### Configure 
 This step will simply selects and configures the default joint constraint sampler of MoveIt!.
 
 ### Sample
+Simply call the sample method of the joints constraint sampler of MoveIt!.
 
 ## Pose constraint case
 ### Configure 
@@ -41,6 +42,10 @@ The configuration of this case is done in several steps. It configures three sam
   * For the right arm, the allowed collision matrix is configured is to take into account of the links of the left arm.
 
 ### Sample
+The sample is done in several steps. If one step failed the sampler will abort and try a new iteration is the maximum number of attempts is not reached.
+* Sample the torso by using the torso sampler
+* Sample the left arm by using the left arm sampler
+* Sample the right arm by using the right arm sampler
 
 ## Closed kinematic chain case
 ### Configure 
