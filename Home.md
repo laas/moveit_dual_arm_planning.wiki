@@ -34,12 +34,8 @@ TODO
 ### Installation
 [Installation](https://github.com/laas/moveit_dual_arm_planning/wiki/installation) 
 
-### Local documentation
-After the installation step, you can generate the documentation on your computer if you need to have an offline access to it.
-[Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/local_documentation) 
-
 ### Tutorials 
-[Offline tutorials] (https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials)
+[Offline tutorials] (https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials)  
 [Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)  
 [Adding/Updating a planner to publish its state: custom planner](https://github.com/laas/moveit_dual_arm_planning/wiki/customize_planner)  
 
