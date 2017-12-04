@@ -79,7 +79,7 @@ These planners are currently the one with the "Custom" suffix in their name ::
 
 To finish
 ---------
-Once your workspace has all the required packages, go bask to its root and build::
+Once your workspace has all the required packages, go back to its root and build::
 
   $ cd ../
   $ catkin build
