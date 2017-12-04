@@ -16,7 +16,6 @@ This wiki contains:
 * Description about the concept
 * Descriptions of the modules
 * Instructions to install the code
-* Instructions to generate documentation on your computer
 * Some tutorials describing and showing the dual arm capability (c++ and python)
 * Some results about the dual arm planning
 
@@ -40,6 +39,7 @@ After the installation step, you can generate the documentation on your computer
 [Local documentation](https://github.com/laas/moveit_dual_arm_planning/wiki/local_documentation) 
 
 ### Tutorials 
+[Offline tutorials] (https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials)
 [Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)  
 [Adding/Updating a planner to publish its state: custom planner](https://github.com/laas/moveit_dual_arm_planning/wiki/customize_planner)  
 
