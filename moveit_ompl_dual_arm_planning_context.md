@@ -12,4 +12,4 @@ The planning context allows to configure the MoveIt! planning problem for the OM
 * select and configure the samplers
 * configure the validity state checker
 * configure and solve the OMPL problem
-* from the resulted path of OMPL simplified and densified the path. Then generate the trajectory (time parametrization).
+* from the resulted path of OMPL simplify and densify the path. Then generate the trajectory (time parametrization).
