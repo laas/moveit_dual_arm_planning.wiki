@@ -1,7 +1,7 @@
 Overview
 --------
 
-If you need to have an off-line access to the documentation on your computer then this tutorial will guide you to generate the html pages:
+If you need to have an offline access to the tutorials on your computer then this tutorial will guide you to generate the html pages:
 
 Pre-requisites
 --------------
