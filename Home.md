@@ -35,7 +35,7 @@ TODO
 [Installation](https://github.com/laas/moveit_dual_arm_planning/wiki/installation) 
 
 ### Tutorials 
-[Offline tutorials] (https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials)  
+[Offline tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials)  
 [Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)  
 [Adding/Updating a planner to publish its state: custom planner](https://github.com/laas/moveit_dual_arm_planning/wiki/customize_planner)  
 
