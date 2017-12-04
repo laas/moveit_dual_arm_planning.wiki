@@ -4,7 +4,7 @@ This package, inspired from the moveit_planners package, defines the context for
 # Why use the moveit_ompl_planning_interface package
 For development of the dual arm capability, we developed a new state space, new state sampler, modified planners and create optimization objectives for cost based planning. In order to not interfere with the moveIt! source code and to have a better control on the planning problem we chose to used the moveit_ompl_planning_interface package which provide a mechanism to load and easily configure a planning context. It override the default planning context define in the moveit_planners package.
 
-# Why is the planning context?
+# What is the planning context?
 The planning context allows to configure the MoveIt! planning problem for the OMPL library. In short the planning context do:
 * select and configure the planner
 * select and configure the state space
