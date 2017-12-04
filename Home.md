@@ -41,7 +41,7 @@ TODO
 [Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)  
 [Adding/Updating a planner to publish its state: custom planner](https://github.com/laas/moveit_dual_arm_planning/wiki/customize_planner) 
 #### Demos
-[Dual arm pick/place] (https://github.com/laas/moveit_dual_arm_planning/wiki/dual_pick_place_tuto)
+[Dual arm pick/place](https://github.com/laas/moveit_dual_arm_planning/wiki/dual_pick_place_tuto)
  
 
 ### Results about the dual arm planning
