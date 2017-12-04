@@ -13,3 +13,12 @@ The planning context allows to configure the MoveIt! planning problem for the OM
 * configure the validity state checker
 * configure and solve the OMPL problem
 * from the resulted path of OMPL simplify and densify the path. Then generate the trajectory (time parametrization).
+
+# Components
+## State space: ObjectJointsModelStateSpace
+This state space derived from ModelBasedStateSpace which derived from the OMPL StateSpace.
+This class defines:
+* the representation of a state of the robot and methods to manage the state (allocate, copy, free). A state hold the values of the joints, the pose of the end effectors ans the object to manipulate.
+* an interpolation method to construct an intermediate state q between two given states q1 and q2. The interpolation is done first in the joints space (allows to have values of the joints close to the final solution, useful for numeric IK solvers as KDL), then the target frame (object or an end effector link) is interpolated in SE3 space. Then, if the torso is used it will be interpolated. Next for each arm the IK solver will be called to reached the end effector position. Finally a distance check is done (d_q1_q2*jump_factor < d_q1_q + d_q_q2) in order to avoid jump in the solution (for instance jump between elbow high and elbow low).
+
+## State space sampler: ObjectJointsModelStateSpaceSampler
