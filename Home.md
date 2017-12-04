@@ -37,7 +37,7 @@ TODO
 ### Tutorials 
 Tutorials in c++ and python are available locally after generating the offline tutorials (below).
 [Offline tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials)  
-This tutorials will guide you through:
+These tutorials will guide you through:
 * How to setup your robot
 * How to use dual arm pick and place to manipulate a part
 * ...
