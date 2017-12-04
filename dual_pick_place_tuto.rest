@@ -1,0 +1,103 @@
+Dual arm pik/place tutorial
+==================================
+
+.. note:: This tutorial has only been tested with ROS Indigo. The source code is not public yet so only registered members can follow this tutorial.
+
+Pre-requisites
+--------------
+
+
+* You have a catkin workspace
+* You have followed the previous tutorial on how to `setup your robot <../../setup_robot/setup_robot_tutorial.html>`_ .
+
+
+The dual arm pick and place actions are defined in a MoveIt! capability where
+two action servers wait to process dual arm pick or place requests to plan/execute the motions.
+
+In this example, we will run through the C++ code required to pick an object with both
+arms and place it at a desired location using both arms and the torso.
+
+The demo
+--------
+
+.. tutorial-formatter:: ../src/dual_arm_pick_place_tutorial.cpp
+
+The entire code
+---------------
+The entire code can be seen in the :daw_private_project:`moveit_dual_arm_planning_tutorials<>` repository in the moveit_dual_arm_planning_tutorials/doc/pr2_tutorials/dual_arm_pick_place directory.
+
+Declaring the executable
+------------------------
+To launch the demo you need to add to the CMakeList.txts of your demo the declaration of your executable, this is the example for this demo ::
+
+    add_executable(dual_arm_pick_place_tutorial src/dual_arm_pick_place_tutorial.cpp)
+    target_link_libraries(dual_arm_pick_place_tutorial ${catkin_LIBRARIES} ${Boost_LIBRARIES})
+    install(TARGETS dual_arm_pick_place_tutorial DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})
+
+
+The launch files
+----------------
+The entire launch file is in the moveit_dual_arm_planning_tutorials package
+For this demo there is two launch files.
+
+* *demo.launch* will launch the planning_context, the joint and robot state publisher, RViz and move_group with the requied components to use the dual arm capability.
+* *dual_arm_pick_place_tuto.launch* will just launch a node executing the code presented above to pick and place the object with both arms.
+
+
+Compiling the code
+------------------
+To compile, go to the root of your workspace ::
+
+    catkin config --extend /opt/ros/indigo --cmake-args -DCMAKE_BUILD_TYPE=Release
+    catkin build
+
+
+Running the code
+----------------
+
+Roslaunch the two launch files in two terminals in this order to run the code directly from moveit_dual_arm_planning_tutorials::
+
+ roslaunch moveit_dual_arm_planning_tutorials demo.launch
+ roslaunch moveit_dual_arm_planning_tutorials dual_arm_pick_place_tuto.launch
+
+Don't forget to source your environement before to roslaunch!
+
+Once it it launched it is required to do in the "Displays" panel (generaly on the left side of the RViz window)
+
+* In "Global Options" select the fixed frame = odom_combined
+* If not already here "Add" the "PlanningScene" display and select its planning scene topic = move_group/monitored_planning_scene
+
+Then go back to the second terminal to play the demo by pressing enter at each step.
+
+If the execution failed and it is linked to the moveit fake controller manager plugin you must install the dedicated package: moveit-fake-controller-manager.
+
+
+Expected Output
+---------------
+
+In Rviz, we should be able to see the setting of the environment and three trajectories:
+
+ 1. The two columns support and a bar on it are added to the planning scene,
+
+    |A|
+
+
+ 2. The robot picks the bar with the left arm. The approach translation and the postures of the gripper can be observed,
+
+    |B|
+
+
+ 3. The robot picks the bar with the right arm. The approach translation and the postures of the gripper can be observed,
+
+    |C|
+
+
+ 4. The robot places the bar at the desired location. The start and approach translations can be observed,
+
+    |D|
+
+
+.. |A| image:: dual_arm_pick_place_set_ps.png
+.. |B| image:: dual_arm_pick_place_pick_larm.png
+.. |C| image:: dual_arm_pick_place_pick_rarm.png
+.. |D| image:: dual_arm_pick_place_place_arms_torso.png
