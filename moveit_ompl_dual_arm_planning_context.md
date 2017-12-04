@@ -24,6 +24,8 @@ This state space derived from ModelBasedStateSpace which derived from the OMPL S
 This class defines:
 * the representation of a state of the robot and methods to manage the state (allocate, copy, free). A state hold the values of the joints, the pose of the end effectors ans the object to manipulate. It also contains flags about its validity, state of the computation (IK, FK, object state computed).
 * an interpolation method to construct an intermediate state q between two given states q1 and q2. The interpolation is done first in the joints space (allows to have values of the joints close to the final solution, useful for numeric IK solvers as KDL), then the target frame (object or an end effector link) is interpolated in SE3 space. Then, if the torso is used it will be interpolated. Next for each arm the IK solver will be called to reached the end effector position. Finally a distance check is done (d_q1_q2*jump_factor < d_q1_q + d_q_q2) in order to avoid jump in the solution (for instance jump between elbow high and elbow low). If the interpolation failed (collision, no IK solution, ...) the state will be marked as invalid.
-* a distance function to evaluate the distance between two state q1 and q2. It does the sum of the distance in the joints space, the distance between the end effectors (SE3 space) and the object (SE3 space)
+* a distance function to evaluate the distance between two states q1 and q2. It does the sum of the distance in the joints space, the distance between the end effectors (SE3 space) and the object (SE3 space)
+* an object distance function to evaluate only the distance of the object between two states q1 and q2.
+
 
 ## State space sampler: ObjectJointsModelStateSpaceSampler
