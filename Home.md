@@ -35,13 +35,14 @@ TODO
 [Installation](https://github.com/laas/moveit_dual_arm_planning/wiki/installation) 
 
 ### Tutorials 
-#### Documentation
+Tutorials in c++ and python are available locally after generating the offline tutorials (below).
 [Offline tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials)  
-#### Setup
-[Setup your robot](https://github.com/laas/moveit_dual_arm_planning/wiki/setup_robot)  
-[Adding/Updating a planner to publish its state: custom planner](https://github.com/laas/moveit_dual_arm_planning/wiki/customize_planner) 
-#### Demos
-Tutorials in c++ and python are available locally after generating the offline tutorials.
+This tutorials will guide you through:
+* How to setup your robot
+* How to use dual arm pick and place to manipulate a part
+* ...
+
+
  
 
 ### Results about the dual arm planning
