@@ -47,6 +47,10 @@ These tutorials will guide you through:
 ### Results about the dual arm planning
 TODO
 
+### Related publications
+* TODO: Add article about the project
+* TODO: Add articles about dual arm motion planning (Juan Cortés et al)
+
 ### Other
 [FAQ](https://github.com/laas/moveit_dual_arm_planning/wiki/FAQ)
 
