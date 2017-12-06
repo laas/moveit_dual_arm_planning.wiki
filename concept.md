@@ -3,6 +3,9 @@ The concept of the dual arm capability is described from the high level (user po
 
 # User point of view level
 For a user the dual arm capability is a method of a MoveGroupX (which derives MoveGroup). The user only need to set parameters in the instance of MoveGroupX to configure the request. Internally this instance has an action client for each dual arm actions and manage the ROS action system automatically.
+`moveit_dual_arm::MoveGroupX arms("arms");
+ 
+ dual_arm_msgs::DualArmPlaceLocation loc;`
 
 # Action servers level
 At a lower level, currently, two actions servers are available: dual arm pick & place.
