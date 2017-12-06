@@ -20,7 +20,7 @@ This wiki contains:
 * Some results about the dual arm planning
 
 ### Concept description:
-TODO
+This section explains the [concept](https://github.com/laas/moveit_dual_arm_planning/wiki/concept) of the moveit dual arm capability.
 
 ### Modules descriptions:
 [move_groupx](https://github.com/laas/moveit_dual_arm_planning/wiki/move_groupx)  
