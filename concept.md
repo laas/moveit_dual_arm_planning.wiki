@@ -2,22 +2,21 @@
 The concept of the dual arm capability is described from the high level (user point of view) to the low level.
 
 # User point of view level
-For a user the dual arm capability is a method of a MoveGroupX (which derives MoveGroup). The user only need to set parameters in the instance of MoveGroupX to configure the request. Internally this instance has an action client for each dual arm actions and manage the ROS action system automatically.  
-`
-moveit_dual_arm::MoveGroupX arms("arms");
-arms.setPlannerId("RRTConnectkConfigDualArm");
+For a user the dual arm capability is a method of a MoveGroupX (which derives from MoveGroup). The user only need to set parameters in the instance of MoveGroupX to configure the request. Internally this instance has an action client for each dual arm actions and manage the ROS action system automatically.  
+> moveit_dual_arm::MoveGroupX arms("arms");   
+> arms.setPlannerId("RRTConnectkConfigDualArm");  
+>  
+> dual_arm_msgs::DualArmPlaceLocation loc;  
+> loc.id = "loc_da_1" + obj;  
+> loc.first_eef_link = r_arm.getLinkNames().back();  
+> loc.second_eef_link = l_arm.getLinkNames().back();  
+> loc.place_pose.header.frame_id = world_frame;  
+> setPosePosition(loc.place_pose.pose, 0.7, 0., 1.2);  
+> setPoseRPY(loc.place_pose.pose, M_PIl/2., 0., 0.);  
+> loc.frame_to_place = target_link;  
+>   
+> arms.dual_arm_place(obj, std::vector<dual_arm_msgs::DualArmPlaceLocation>(1, loc), trajectories);  
 
-dual_arm_msgs::DualArmPlaceLocation loc;
-loc.id = "loc_da_1" + obj;
-loc.first_eef_link = r_arm.getLinkNames().back();
-loc.second_eef_link = l_arm.getLinkNames().back();
-loc.place_pose.header.frame_id = world_frame;
-setPosePosition(loc.place_pose.pose, 0.7, 0., 1.2);
-setPoseRPY(loc.place_pose.pose, M_PIl/2., 0., 0.);
-loc.frame_to_place = target_link;
-
-arms.dual_arm_place(obj, std::vector<dual_arm_msgs::DualArmPlaceLocation>(1, loc), trajectories);
-`
 
 # Action servers level
 At a lower level, currently, two actions servers are available: dual arm pick & place.
