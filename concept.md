@@ -2,7 +2,7 @@
 The concept of the dual arm capability is described from the high level (user point of view) to the low level.
 
 # User point of view level
-For a user the dual arm capability is a method of a MoveGroupX (which derives from MoveGroup). The user only need to set parameters in the instance of MoveGroupX to configure the request. Internally this instance has an action client for each dual arm actions and manage the ROS action system automatically. Below, this is a basic example of c++ code to use the dual arm place action. More complete example can be seen in the [offline tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials).  
+For a user the dual arm capability can be used through two methods (dual_arm_pick, dual_arm_place) of a MoveGroupX (which derives from MoveGroup). The user only needs to set parameters in the instance of MoveGroupX to configure the request. Internally this instance has an action client for each dual arm actions. Below, this is a basic example of c++ code to use the dual arm place action. More complete examples can be seen in the [offline tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials).  
 > moveit_dual_arm::MoveGroupX arms("arms");   
 > arms.setPlannerId("RRTConnectkConfigDualArm");  
 >  
