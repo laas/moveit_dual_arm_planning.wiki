@@ -35,7 +35,7 @@ This section explains the [concept](https://github.com/laas/moveit_dual_arm_plan
 [Installation](https://github.com/laas/moveit_dual_arm_planning/wiki/installation) 
 
 ### Tutorials 
-Tutorials in c++ and python are available locally after generating the [offline tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials) and also [online](http://homepages.laas.fr/jcortes/DualArmManipTuto/).  
+Tutorials in c++ and python are available [online](http://homepages.laas.fr/jcortes/DualArmManipTuto/) and also locally after generating the [offline tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials).    
   
 These tutorials will guide you through:
 * How to setup your robot
