@@ -42,6 +42,17 @@ The configuration of the robot to use the dual arm capability requires only mino
         type: geometric::RRTConnectCustom
         range: 0.5
 
+* In the same file you need to specify the planner a dual arm group will use. ::
+
+    arms:
+  default_planner_config: RRTConnectCustomkConfigDualArm
+  longest_valid_segment_fraction: 0.01
+  planner_configs:
+    - RRTkConfigDefault
+    - RRTConnectkConfigDefault
+    - ...
+    - RRTConnectCustomkConfigDualArm
+
 * Then, the first file to create is a YAML configuration file (call it *dual_arm_manipulation.yaml* and place it in the *config* directory of your MoveIt! config directory). This will specify the dual_arm configuration for your robot. Here's an example file for configuring the dual arm capability ::
 
     dual_arm_manipulation:
