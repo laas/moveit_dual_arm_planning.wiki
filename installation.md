@@ -71,15 +71,15 @@ Then to enable this feature, go to the moveit_dual_arm_planning meta-package of 
     add_definitions( -DUSE_PLANNERS_VISUAL_TOOLS)
 
 The display of the exploration of the state space by the planner is intrusive, so we rewrite only some planners to offer this feature.
-These planners are currently the one with the "Custom" suffix in their name ::
+These planners are currently the one with the "Custom" suffix in their name::  
 
-    RRTConnectCustom
-    TRRTConnectCustom
-    BiTRRTCustom
+    RRTConnectCustom  
+    TRRTConnectCustom  
+    BiTRRTCustom  
 
 To finish
 ---------
-Once your workspace has all the required packages, go back to its root and build::
+Once your workspace has all the required packages, go back to its root and build::  
 
   $ cd ../
   $ catkin build
