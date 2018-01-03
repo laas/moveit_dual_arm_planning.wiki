@@ -1,7 +1,7 @@
 Install Tutorial
 ================
 
-.. note:: This tutorial has only been tested with ROS Indigo. The source code is not public yet so only registered members can follow this tutorial.
+Note: This tutorial has only been tested with ROS Indigo. The source code is not public yet so only registered members can follow this tutorial.
 
 Overview
 --------
@@ -20,11 +20,11 @@ MoveIt! and ROS
 Creating the catkin workspace
 -----------------------------
 If you already have a catkin workspace you can skip this step.
-To create your catkin workspace which extend opt/ros/indigo enter the following commands::
+To create your catkin workspace which extend opt/ros/indigo enter the following commands::  
 
-  mkdir -p ws_moveit_da/src
-  catkin config --init --extend /opt/ros/indigo
-  catkin build
+  $ mkdir -p ws_moveit_da/src  
+  $ catkin config --init --extend /opt/ros/indigo  
+  $ catkin build  
 
 You can find more information about catkin here: http://catkin-tools.readthedocs.io/en/latest/cheat_sheet.html
 
