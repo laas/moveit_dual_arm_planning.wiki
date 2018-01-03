@@ -54,6 +54,9 @@ The configuration of the robot to use the dual arm capability requires only mino
          - ...
          - RRTConnectCustomkConfigDualArm
 
+* Next we need to specify the type of planning_plugin that will be used for motion planning. Open the file "ompl_planning_pipeline.launch.xml" in the launch folder and update the planning_plugin variable. ::
+
+    <arg name="planning_plugin" value="ompl_interface/OMPLPlanningContextManager" />
 
 * Then, the first file to create is a YAML configuration file (call it *dual_arm_manipulation.yaml* and place it in the *config* directory of your MoveIt! config directory). This will specify the dual_arm configuration for your robot. Here's an example file for configuring the dual arm capability ::
 
