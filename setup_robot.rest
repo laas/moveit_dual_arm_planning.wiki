@@ -46,7 +46,7 @@ The configuration of the robot to use the dual arm capability requires only mino
 * In the same file you need to specify the planner a dual arm group will use. ::
 
     arms:
-      default_planner_config: RRTConnectCustomkConfigDualArm
+       default_planner_config: RRTConnectCustomkConfigDualArm
        longest_valid_segment_fraction: 0.01
        planner_configs:
          - RRTkConfigDefault
