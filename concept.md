@@ -18,7 +18,7 @@ For a user the dual arm capability can be used through two methods (dual_arm_pic
 > arms.dual_arm_place(obj, std::vector<dual_arm_msgs::DualArmPlaceLocation>(1, loc), trajectories);  
 
 
-# Action servers level
+# Action servers level: Dual Arm manipulation servers
 At a lower level, currently, two actions servers are available: dual arm pick & place.
 At the starting of MoveIt! the two action servers are launched and wait for a dual arm planning request. These servers process a dual arm request in a similar way by performing three stages.
 The first stage try to generate the goal state and check its validity. If it is a success the stage 2 is performed. In this stage all the translation trajectories (start, approach, retreat) and the grippers trajectories (open, close) are generated. Then the last stage try to generate the remaining part of the trajectory by using a random sampling-based planner.
