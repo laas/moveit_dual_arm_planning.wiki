@@ -19,6 +19,7 @@ For a user the dual arm capability can be used through two methods (dual_arm_pic
 >   
 > arms.dual_arm_place(obj, std::vector<dual_arm_msgs::DualArmPlaceLocation>(1, loc), trajectories);  
 
+More information about [move_group_x](https://github.com/laas/moveit_dual_arm_planning/wiki/move_groupx).
 
 # Action servers level: Dual arm manipulation servers
 At a lower level, currently, two actions servers are available: dual arm pick & place.
