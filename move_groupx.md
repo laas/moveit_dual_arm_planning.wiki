@@ -18,3 +18,5 @@ This is the list of parameters than can be set for a dual arm request through Mo
 In addition parameters specific to a request are set in structure given to the dual_arm_pick or dual_place_function.
 
 The dual arm pick function takes as input the name of the object to pick and a vector of [moveit_msgs::Grasp](http://docs.ros.org/indigo/api/moveit_msgs/html/msg/Grasp.html). On success it will return a vector of trajectories following the information provided in the Grasp message (start translation, planned trajectory, approach translation and retreat translation).
+
+The dual arm place function takes as input the name of the object to place and a vector of dual_arm_msgs::DualArmPlaceLocation. On success it will return a vector of trajectories following the information provided in the DualArmPlaceLocation message (start translation, planned trajectory, approach translation and retreat translation).
