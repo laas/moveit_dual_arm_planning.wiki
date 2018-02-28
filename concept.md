@@ -1,5 +1,5 @@
 # Overview
-The dual arm feature is connected to MoveIt! as new capability. This connection is based on a plugin mechanism offered by MoveIt!. This new plugin called move_group::MoveGroupDualArmPickPlaceAction is based on the MoveIt! plugin move_group::MoveGroupCapability. See this page for more information about the plugin mechanism provided by MoveIt!.
+The dual arm feature is connected to MoveIt! as new capability. This connection is based on a [plugin mechanism offered by MoveIt!](http://moveit.ros.org/documentation/plugins/). This new plugin called move_group::MoveGroupDualArmPickPlaceAction is based on the MoveIt! plugin move_group::MoveGroupCapability. 
 
 The dual arm feature is plug to MoveIt! by mainly two plugins: 
 * move_group::MoveGroupCapability plugin for high level functionalities (dual arm pick/place actions)
