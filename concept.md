@@ -4,7 +4,7 @@ By taking the MoveIt! architecture (see figure below) the dual arm functionality
 
 ![moveit dual arm capability](https://git.code.tecnalia.com/yoann.solana1/moveit_dual_arm_planning/blob/master/moveit_dual_dam_documentation/Pictures/moveit_dual_arm_capability.png)
 
-[[https://git.code.tecnalia.com/yoann.solana1/moveit_dual_arm_planning/blob/master/moveit_dual_dam_documentation/Pictures/moveit_dual_arm_capability.png|alt=octocat]]
+
 
 
 The dual arm feature is plug to MoveIt! by mainly two plugins: 
