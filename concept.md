@@ -1,7 +1,11 @@
 # Overview
-The concept of the dual arm capability is described from the high level (user point of view) to the low level.
+The dual arm feature is connected to MoveIt! as new capability. This connection is based on a plugin mechanism offered by MoveIt!. This new plugin called move_group::MoveGroupDualArmPickPlaceAction is based on the MoveIt! plugin move_group::MoveGroupCapability. See this page for more information about the plugin mechanism provided by MoveIt!.
 
-TODO: Add functionnal_view figure
+The dual arm feature is plug to MoveIt! by mainly two plugins: 
+* move_group::MoveGroupCapability plugin for high level functionalities (dual arm pick/place actions)
+* planning_interface::PlannerManager for low level functionalities (planning with dual arm constraints)
+
+The concept of the dual arm capability is described from the high level (user point of view) to the low level.
 
 # User point of view level: MoveGroupX
 For a user the dual arm capability can be used through two methods (dual_arm_pick, dual_arm_place) of a MoveGroupX (which derives from MoveGroup). The user only needs to set parameters in the instance of MoveGroupX to configure the request. Internally this instance has an action client for each dual arm actions. Below, this is a basic example of c++ code to use the dual arm place action. More complete examples can be seen in the [offline tutorials](https://github.com/laas/moveit_dual_arm_planning/wiki/offline_tutorials).  
