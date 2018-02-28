@@ -2,8 +2,7 @@
 The dual arm feature is composed of several packages which where developed to take advantage of the [plugin mechanism offered by MoveIt!](http://moveit.ros.org/documentation/plugins/). 
 By taking the MoveIt! architecture (see figure below) the dual arm functionality is plugged to MoveIt! as a new capability with a plugin called move_group::MoveGroupDualArmPickPlaceAction and based on the MoveIt! plugin move_group::MoveGroupCapability. 
 
-![moveit dual arm capability](moveit_dual_dam_documentation/Pictures/moveit_dual_arm_capability.png)
-
+![moveit dual arm planning](https://git.code.tecnalia.com/yoann.solana1/moveit_dual_arm_planning/blob/master/moveit_dual_dam_documentation/Pictures/moveit_dual_arm_capability.png)
 
 
 
