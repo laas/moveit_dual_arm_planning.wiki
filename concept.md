@@ -5,7 +5,6 @@ By taking the MoveIt! architecture (see figure below) the dual arm functionality
 ![moveit dual arm planning](https://git.code.tecnalia.com/yoann.solana1/moveit_dual_arm_planning/blob/master/moveit_dual_dam_documentation/Pictures/moveit_dual_arm_capability.png)
 
 
-
 The dual arm feature is plug to MoveIt! by mainly two plugins: 
 * move_group::MoveGroupCapability plugin for high level functionalities (dual arm pick/place actions)
 * planning_interface::PlannerManager for low level functionalities (planning with dual arm constraints)
